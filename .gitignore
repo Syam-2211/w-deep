@@ -1,0 +1,21 @@
+node_modules/
+.env
+.DS_Store
+npm-debug.log
+
+# Ignore media files
+*.mp3
+*.mp4
+*.jpg
+*.jpeg
+*.png
+
+# Ignore WhatsApp/Baileys Session Files (The clutter)
+auth_info_baileys/
+app-state-sync*
+pre-key*
+sender-key*
+session-*
+creds.json
+users.json
+identifier-*
